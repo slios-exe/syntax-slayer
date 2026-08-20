@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://bxj6jvcfhp241"]
+
+[ext_resource type="Script" uid="uid://cedf1bn8plkel" path="res://objects/door.gd" id="1_j7xx1"]
+[ext_resource type="Texture2D" uid="uid://ci52sy8t5ueh2" path="res://addons/objects/doorOpenAnim.png" id="2_j7xx1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khffo"]
+atlas = ExtResource("2_j7xx1")
+region = Rect2(220, 632, 164, 339)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4hvcy"]
+atlas = ExtResource("2_j7xx1")
+region = Rect2(718, 300, 158, 324)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_87mug"]
+atlas = ExtResource("2_j7xx1")
+region = Rect2(696, 0, 158, 291)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_encw8"]
+atlas = ExtResource("2_j7xx1")
+region = Rect2(189, 29, 158, 247)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_87mug"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khffo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4hvcy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_87mug")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_encw8")
+}],
+"loop": false,
+"name": &"close",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_encw8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_87mug")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4hvcy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khffo")
+}],
+"loop": false,
+"name": &"open",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_566yj"]
+size = Vector2(157, 244)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j7xx1"]
+size = Vector2(180, 540)
+
+[sub_resource type="FontVariation" id="FontVariation_j7xx1"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_j7xx1"]
+font = SubResource("FontVariation_j7xx1")
+font_size = 65
+font_color = Color(0.9428228, 0.94282264, 0.94282264, 1)
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Door" type="Node2D" unique_id=1533109105]
+visibility_layer = 2
+script = ExtResource("1_j7xx1")
+
+[node name="DoorSprite" type="AnimatedSprite2D" parent="." unique_id=862108853]
+position = Vector2(88, -130)
+sprite_frames = SubResource("SpriteFrames_87mug")
+animation = &"close"
+frame = 3
+frame_progress = 1.0
+
+[node name="DoorBody" type="StaticBody2D" parent="." unique_id=639477897]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorBody" unique_id=894886402]
+visible = false
+position = Vector2(88.5, -128)
+shape = SubResource("RectangleShape2D_566yj")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1425134023]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1127779153]
+visible = false
+position = Vector2(89, -134)
+shape = SubResource("RectangleShape2D_j7xx1")
+debug_color = Color(1.2032688e-06, 0.6478012, 0.20950398, 0.41960785)
+
+[node name="InteractionPrompt" type="Label" parent="." unique_id=1521919524]
+visible = false
+offset_left = -168.0
+offset_top = -121.0
+offset_right = 380.0
+offset_bottom = -31.0
+text = "Press \"E\" to Open"
+label_settings = SubResource("LabelSettings_j7xx1")
+
+[connection signal="body_entered" from="InteractionArea" to="." method="_on_interaction_area_body_entered"]
+[connection signal="body_exited" from="InteractionArea" to="." method="_on_interaction_area_body_exited"]
