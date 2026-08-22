@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dwcdmck7kst8e"]
+
+[ext_resource type="Script" uid="uid://dn4bt2vuqe7sk" path="res://objects/staticdoor.gd" id="2_k5k8o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eqgtd"]
+size = Vector2(58.5, 30.5)
+
+[node name="staticentrancedoor" type="Node2D" unique_id=728832619]
+
+[node name="staticdoor" type="Area2D" parent="." unique_id=236623446]
+script = ExtResource("2_k5k8o")
+destination_scene = "uid://cvvxgoilykpea"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="staticdoor" unique_id=1081621404]
+position = Vector2(32.75, -15.75)
+shape = SubResource("RectangleShape2D_eqgtd")
+debug_color = Color(1.8289685e-06, 0.6466742, 0.23879766, 0.41960785)
+
+[connection signal="body_entered" from="staticdoor" to="staticdoor" method="_on_body_entered"]
+[connection signal="body_exited" from="staticdoor" to="staticdoor" method="_on_body_exited"]

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://odmaoj61lbcf"
-path="res://.godot/imported/fullarea.png-9d2555510904fb37533e7c242f7fe4e3.ctex"
+uid="uid://budgxv6vigks4"
+path="res://.godot/imported/fullarea.png-74b46ee018e3d7f692b83553270dff90.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/addedTileMAp/fullarea.png"
-dest_files=["res://.godot/imported/fullarea.png-9d2555510904fb37533e7c242f7fe4e3.ctex"]
+source_file="res://addons/structures/fullarea.png"
+dest_files=["res://.godot/imported/fullarea.png-74b46ee018e3d7f692b83553270dff90.ctex"]
 
 [params]
 

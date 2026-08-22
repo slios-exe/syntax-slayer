@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dt5ovvi1minqh"]
+
+[ext_resource type="Script" uid="uid://65juq4dl6viw" path="res://objects/exitdoor.gd" id="1_va75q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3vwvr"]
+size = Vector2(58.5, 30.5)
+
+[node name="exitdoor" type="Node2D" unique_id=908849518]
+
+[node name="staticdoor" type="Area2D" parent="." unique_id=445110145]
+script = ExtResource("1_va75q")
+destination_scene = "uid://cgjrwsudgmeu0"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="staticdoor" unique_id=638358925]
+position = Vector2(32.75, -15.75)
+shape = SubResource("RectangleShape2D_3vwvr")
+debug_color = Color(1.8289685e-06, 0.6466742, 0.23879766, 0.41960785)
+
+[connection signal="body_entered" from="staticdoor" to="staticdoor" method="_on_body_entered"]
+[connection signal="body_exited" from="staticdoor" to="staticdoor" method="_on_body_exited"]
