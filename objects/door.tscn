@@ -69,7 +69,7 @@ font = SubResource("FontVariation_j7xx1")
 font_size = 65
 font_color = Color(0.9428228, 0.94282264, 0.94282264, 1)
 outline_size = 8
-outline_color = Color(0, 0, 0, 1)
+outline_color = Color(0.62152386, 0.62152386, 0.6215238, 1)
 
 [node name="Door" type="Node2D" unique_id=1533109105]
 visibility_layer = 2
@@ -98,12 +98,13 @@ debug_color = Color(1.2032688e-06, 0.6478012, 0.20950398, 0.41960785)
 
 [node name="InteractionPrompt" type="Label" parent="." unique_id=1521919524]
 visible = false
-offset_left = -168.0
-offset_top = -121.0
-offset_right = 380.0
-offset_bottom = -31.0
-text = "Press \"E\" to Open"
+offset_left = -91.0
+offset_top = -138.0
+offset_right = 289.0
+offset_bottom = -48.0
+text = "Tap to open"
 label_settings = SubResource("LabelSettings_j7xx1")
 
 [connection signal="body_entered" from="InteractionArea" to="." method="_on_interaction_area_body_entered"]
 [connection signal="body_exited" from="InteractionArea" to="." method="_on_interaction_area_body_exited"]
+[connection signal="input_event" from="InteractionArea" to="." method="_on_interaction_area_input_event"]

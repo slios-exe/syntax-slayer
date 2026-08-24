@@ -1,7 +1,6 @@
 extends CharacterBody2D
 
-@onready var target1 = $"../boy2D"
-@onready var target2 = $"../girl2D"
+@onready var target = $"../player"
 @onready var animated_sprite = $antanim
 @onready var detection_area = $Area2D   # must exist in the scene tree
 
@@ -42,36 +41,23 @@ func _wander(delta):
 	animated_sprite.play("walk")
 
 func _fight(_delta):
-	var targets = [target1, target2]
-	var closest = targets[0]
-	var min_dist = global_position.distance_to(closest.global_position)
-
-	for t in targets:
-		var dist = global_position.distance_to(t.global_position)
-		if dist < min_dist:
-			min_dist = dist
-			closest = t
-
-	var direction = (closest.global_position - global_position).normalized()
+	# Directly chase the single player target
+	var direction = (target.global_position - global_position).normalized()
 	velocity = direction * speed
 	move_and_slide()
 
-	animated_sprite.flip_h = closest.global_position.x >= global_position.x
+	animated_sprite.flip_h = target.global_position.x >= global_position.x
 	animated_sprite.play("attack")
 
-func _on_body_entered(body):
-	if body.is_in_group("Player"):
+func _on_area_2d_body_entered(body: Node2D) -> void:
+	print("Body entered:", body.name)  # Debug
+	if body.is_in_group("player"):
+		print("Player detected!")       # Debug
 		current_state = State.FIGHT
 
-func _on_body_exited(body):
-	if body.is_in_group("Player"):
-		current_state = State.WANDER
-
-
-func _on_area_2d_body_entered(body: Node2D) -> void:
-	if body.is_in_group("Player"):
-		current_state = State.FIGHT   # switch to fight mode
 
 func _on_area_2d_body_exited(body: Node2D) -> void:
-	if body.is_in_group("Player"):
-		current_state = State.WANDER  # go back to wandering
+	print("Body exited:", body.name)   # Debug
+	if body.is_in_group("player"):
+		print("Player left zone!")      # Debug
+		current_state = State.WANDER

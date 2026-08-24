@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var speed = 230
-@onready var animated_sprite = $girlanim
+@onready var animated_sprite = $playeranim
 
 @export var animation_speed = 0.1
 

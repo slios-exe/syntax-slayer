@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://d20uptwwvf5pi" path="res://addons/addedTileMAp/1.png" id="1_p06cc"]
 [ext_resource type="Texture2D" uid="uid://bs5fl34pfb2x3" path="res://addons/structures/schoolinterior.png" id="2_1yd72"]
 [ext_resource type="Texture2D" uid="uid://dmdhvbpv6636j" path="res://addons/playerskin/invert.png" id="2_k3v5b"]
-[ext_resource type="Script" uid="uid://bi8ou7nolrbvt" path="res://PlayerGDScripts/boy_2d.gd" id="4_k3v5b"]
+[ext_resource type="Script" uid="uid://bi8ou7nolrbvt" path="res://PlayerGDScripts/player.gd" id="4_k3v5b"]
 [ext_resource type="Texture2D" uid="uid://dx6nlh30qrdpu" path="res://addons/structures/tileset_256.png" id="5_165oj"]
 [ext_resource type="Texture2D" uid="uid://budgxv6vigks4" path="res://addons/structures/fullarea.png" id="5_brct5"]
 [ext_resource type="PackedScene" uid="uid://dt5ovvi1minqh" path="res://objects/exitdoor.tscn" id="5_edt8n"]
@@ -12909,21 +12909,21 @@ position = Vector2(223, 62)
 
 [node name="theplayer" type="Node" parent="." unique_id=66060396]
 
-[node name="boy2D" type="CharacterBody2D" parent="theplayer" unique_id=1330625031 groups=["player"]]
+[node name="player" type="CharacterBody2D" parent="theplayer" unique_id=1330625031 groups=["player"]]
 y_sort_enabled = true
 position = Vector2(208, 61)
 script = ExtResource("4_k3v5b")
 
-[node name="boybox" type="CollisionShape2D" parent="theplayer/boy2D" unique_id=2118536280]
+[node name="playerbox" type="CollisionShape2D" parent="theplayer/player" unique_id=2118536280]
 position = Vector2(14, 1)
 shape = SubResource("CapsuleShape2D_edt8n")
 
-[node name="Camera2D" type="Camera2D" parent="theplayer/boy2D" unique_id=2040667692]
+[node name="Camera2D" type="Camera2D" parent="theplayer/player" unique_id=2040667692]
 zoom = Vector2(1.2, 1.2)
 position_smoothing_enabled = true
 rotation_smoothing_enabled = true
 
-[node name="boyanim" type="AnimatedSprite2D" parent="theplayer/boy2D" unique_id=476634201]
+[node name="playeranim" type="AnimatedSprite2D" parent="theplayer/player" unique_id=476634201]
 z_index = 1
 position = Vector2(12.999969, -2.0000424)
 scale = Vector2(0.12070648, 0.11740907)
