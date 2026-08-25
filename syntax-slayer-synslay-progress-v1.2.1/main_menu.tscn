@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://cuqr1x78ryspi"]
+
+[ext_resource type="FontFile" uid="uid://c4eprns11w1po" path="res://addons/addedFonts/Pixel Game.otf" id="1_06t4h"]
+[ext_resource type="Texture2D" uid="uid://cik8apc0fpfgn" path="res://addons/addedImages/blurd background.png" id="1_7vrkn"]
+[ext_resource type="Script" uid="uid://vdaw17wapk2a" path="res://main_menu.gd" id="1_fu7sn"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fu7sn"]
+texture = ExtResource("1_7vrkn")
+modulate_color = Color(0.56897306, 0.56897265, 0.5689729, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jix8l"]
+bg_color = Color(0.3019608, 0.3019608, 0.3019608, 0.6117647)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Main Menu" type="Control" unique_id=1222387610]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fu7sn")
+
+[node name="Panel" type="Panel" parent="." unique_id=374234447]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_fu7sn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=912291111]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -138.5
+offset_top = -70.5
+offset_right = 138.5
+offset_bottom = 70.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="New Game" type="Button" parent="VBoxContainer" unique_id=1234361657]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_jix8l")
+action_mode = 0
+text = "New Game"
+
+[node name="Load Game" type="Button" parent="VBoxContainer" unique_id=2041496211]
+layout_mode = 2
+text = "Load Game"
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=159336896]
+layout_mode = 2
+text = "Settings"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1681629224]
+layout_mode = 2
+text = "Quit"
+
+[node name="Label" type="Label" parent="." unique_id=1262107132]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.34600002
+anchor_right = 0.5
+anchor_bottom = 0.34600002
+offset_left = -20.0
+offset_top = -11.208008
+offset_right = 20.0
+offset_bottom = 11.791992
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_06t4h")
+theme_override_font_sizes/font_size = 44
+text = "Syntax Slayer: The Codex"
+
+[connection signal="pressed" from="VBoxContainer/New Game" to="." method="_on_new_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/Load Game" to="." method="_on_load_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]
