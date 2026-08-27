@@ -1,0 +1,36 @@
+[remap]
+
+importer="font_data_dynamic"
+type="FontFile"
+uid="uid://dd7uslia755is"
+path="res://.godot/imported/Doctor Glitch.otf-1252b4207e76a9054134e03ea5e3ca93.fontdata"
+
+[deps]
+
+source_file="res://addons/addedFonts/Doctor Glitch.otf"
+dest_files=["res://.godot/imported/Doctor Glitch.otf-1252b4207e76a9054134e03ea5e3ca93.fontdata"]
+
+[params]
+
+Rendering=null
+antialiasing=1
+generate_mipmaps=false
+disable_embedded_bitmaps=true
+multichannel_signed_distance_field=false
+msdf_pixel_range=8
+msdf_size=48
+allow_system_fallback=true
+force_autohinter=false
+modulate_color_glyphs=false
+hinting=1
+subpixel_positioning=4
+keep_rounding_remainders=true
+oversampling=0.0
+Fallbacks=null
+fallbacks=[]
+Compress=null
+compress=true
+preload=[]
+language_support={}
+script_support={}
+opentype_features={}

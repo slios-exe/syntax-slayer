@@ -1,0 +1,283 @@
+[gd_scene format=3 uid="uid://4ttq3vlsueg5"]
+
+[ext_resource type="Script" uid="uid://b4lejkf2dgq4i" path="res://character_customization.gd" id="1_tjvf1"]
+[ext_resource type="FontFile" uid="uid://cfwqh7magfo0d" path="res://addons/addedFonts/BetterVCR 25.09.ttf" id="2_1m21q"]
+[ext_resource type="Texture2D" uid="uid://0d840f18d3j2" path="res://addons/addedImages/CCBackground.png" id="2_gddpi"]
+[ext_resource type="Texture2D" uid="uid://bl3cjtdfbufr6" path="res://addons/addedImages/BoyBtn.png" id="3_1vfcd"]
+[ext_resource type="Texture2D" uid="uid://b8gs2mydkwsrt" path="res://addons/addedImages/InfoUI.png" id="3_5v7qw"]
+[ext_resource type="Texture2D" uid="uid://bgmshj7njalwj" path="res://addons/addedImages/ClearBtn.png" id="3_46o33"]
+[ext_resource type="Texture2D" uid="uid://b0jqwk5fkvxxa" path="res://addons/addedImages/InfoEntryUI.png" id="4_5v7qw"]
+[ext_resource type="Texture2D" uid="uid://dq382rxn6sx1m" path="res://addons/addedImages/Enter.png" id="5_1vfcd"]
+[ext_resource type="Texture2D" uid="uid://du030xlrombbv" path="res://addons/addedImages/GirlBtn.png" id="6_q8pkr"]
+[ext_resource type="Texture2D" uid="uid://byg4r0s131kqs" path="res://addons/addedImages/SaveBtn.png" id="7_uc7og"]
+[ext_resource type="Texture2D" uid="uid://duhssk4drotk5" path="res://addons/addedImages/CPlatform.png" id="8_q8pkr"]
+[ext_resource type="Texture2D" uid="uid://sjwj1gqv1e0t" path="res://addons/addedImages/charcustom.png" id="10_xw25x"]
+[ext_resource type="Texture2D" uid="uid://5rq5wkf7tt1s" path="res://addons/addedImages/SRArrow.png" id="11_6crn4"]
+[ext_resource type="Texture2D" uid="uid://day8t3e1bggdh" path="res://addons/addedImages/SLArrow.png" id="12_34rxt"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5v7qw"]
+texture = ExtResource("2_gddpi")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6crn4"]
+texture = ExtResource("3_46o33")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_34rxt"]
+texture = ExtResource("5_1vfcd")
+expand_margin_left = 24.0
+expand_margin_top = 24.0
+expand_margin_right = 24.0
+expand_margin_bottom = 24.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_46o33"]
+texture = ExtResource("5_1vfcd")
+expand_margin_left = 24.0
+expand_margin_top = 24.0
+expand_margin_right = 24.0
+expand_margin_bottom = 24.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_q8pkr"]
+texture = ExtResource("3_1vfcd")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xw25x"]
+texture = ExtResource("6_q8pkr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tjvf1"]
+texture = ExtResource("7_uc7og")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uc7og"]
+texture = ExtResource("8_q8pkr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1vfcd"]
+texture = ExtResource("3_5v7qw")
+expand_margin_left = 30.0
+expand_margin_right = 20.0
+expand_margin_bottom = 15.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_53snj"]
+texture = ExtResource("3_5v7qw")
+expand_margin_left = 30.0
+expand_margin_right = 20.0
+expand_margin_bottom = 15.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sod76"]
+texture = ExtResource("4_5v7qw")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4r687"]
+texture = ExtResource("11_6crn4")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u6cbu"]
+texture = ExtResource("11_6crn4")
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2ydh4"]
+texture = ExtResource("12_34rxt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wvsj5"]
+texture = ExtResource("12_34rxt")
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+
+[node name="CharacterCustomization" type="Control" unique_id=2146398832]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tjvf1")
+
+[node name="Panel" type="Panel" parent="." unique_id=1645838535]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.9990001
+anchor_bottom = 1.0
+offset_right = 0.15185547
+theme_override_styles/panel = SubResource("StyleBoxTexture_5v7qw")
+
+[node name="Clear" type="Button" parent="Panel" unique_id=660102100]
+top_level = true
+texture_filter = 3
+layout_mode = 0
+offset_left = 719.0
+offset_top = 462.0
+offset_right = 862.0
+offset_bottom = 521.0
+theme_override_colors/font_color = Color(0.41568628, 0.41568628, 0.41568628, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_1m21q")
+theme_override_styles/normal = SubResource("StyleBoxTexture_6crn4")
+text = "CLEAR"
+
+[node name="TextEdit" type="TextEdit" parent="Panel" unique_id=808751189]
+top_level = true
+texture_filter = 3
+layout_mode = 0
+offset_left = 742.0
+offset_top = 393.0
+offset_right = 1061.8147
+offset_bottom = 430.0
+theme_override_colors/font_outline_color = Color(0.44313726, 0.44313726, 0.44313726, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_1m21q")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxTexture_34rxt")
+placeholder_text = "Enter Age
+"
+
+[node name="Nameenter" type="TextEdit" parent="Panel" unique_id=720800893]
+top_level = true
+texture_filter = 3
+layout_mode = 0
+offset_left = 742.0
+offset_top = 233.0
+offset_right = 1061.0
+offset_bottom = 270.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.44291073, 0.4429108, 0.4429106, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_1m21q")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_46o33")
+placeholder_text = "Enter Name
+"
+
+[node name="Boy" type="Button" parent="Panel" unique_id=1306623670]
+top_level = true
+texture_filter = 3
+layout_mode = 0
+offset_left = 718.0
+offset_top = 303.0
+offset_right = 862.0
+offset_bottom = 361.0
+theme_override_colors/font_color = Color(0.41568628, 0.41568628, 0.41568628, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_1m21q")
+theme_override_styles/normal = SubResource("StyleBoxTexture_q8pkr")
+text = "BOY
+"
+
+[node name="Girl" type="Button" parent="Panel" unique_id=1602813432]
+top_level = true
+texture_filter = 3
+layout_mode = 0
+offset_left = 942.0
+offset_top = 303.0
+offset_right = 1086.0
+offset_bottom = 361.0
+theme_override_colors/font_color = Color(0.41568628, 0.41568628, 0.41568628, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_1m21q")
+theme_override_styles/normal = SubResource("StyleBoxTexture_xw25x")
+text = "GIRL"
+
+[node name="Save" type="Button" parent="Panel" unique_id=328276156]
+top_level = true
+texture_filter = 3
+layout_mode = 0
+offset_left = 946.0
+offset_top = 464.0
+offset_right = 1086.0
+offset_bottom = 521.0
+theme_override_colors/font_color = Color(0.41568628, 0.41568628, 0.41568628, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_1m21q")
+theme_override_styles/normal = SubResource("StyleBoxTexture_tjvf1")
+text = "SAVE
+"
+
+[node name="Platform" type="Label" parent="Panel" unique_id=361980705]
+texture_filter = 3
+layout_mode = 0
+offset_left = 152.0
+offset_top = 538.0
+offset_right = 497.0
+offset_bottom = 654.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_uc7og")
+
+[node name="player" type="Sprite2D" parent="Panel" unique_id=186633169]
+y_sort_enabled = true
+position = Vector2(319.00003, 416)
+scale = Vector2(0.79830927, 0.7922706)
+texture = ExtResource("10_xw25x")
+
+[node name="Customize" type="Label" parent="." unique_id=754829192]
+top_level = true
+texture_filter = 3
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.051000003
+anchor_top = 0.083000004
+anchor_right = 0.467
+anchor_bottom = 0.25800002
+offset_left = -8.752003
+offset_top = -14.784004
+offset_right = 82.01599
+offset_bottom = -30.184006
+theme_override_colors/font_color = Color(0.6862745, 0.5882353, 0.41960785, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_1m21q")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxTexture_1vfcd")
+text = "Customize Character"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Information" type="Label" parent="." unique_id=755568273]
+top_level = true
+texture_filter = 3
+layout_mode = 0
+offset_left = 710.0
+offset_top = 39.0
+offset_right = 1097.0
+offset_bottom = 137.0
+theme_override_colors/font_color = Color(0.6862745, 0.5882353, 0.41960785, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_1m21q")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxTexture_53snj")
+text = "Information"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayerDE" type="Label" parent="." unique_id=387082495]
+texture_filter = 3
+layout_mode = 0
+offset_left = 681.0
+offset_top = 174.0
+offset_right = 1118.0
+offset_bottom = 614.0
+theme_override_constants/outline_size = 0
+theme_override_styles/normal = SubResource("StyleBoxTexture_sod76")
+
+[node name="SRArrow" type="Button" parent="." unique_id=1430094613]
+texture_filter = 3
+layout_mode = 0
+offset_left = 500.0
+offset_top = 341.0
+offset_right = 580.0
+offset_bottom = 493.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_4r687")
+theme_override_styles/hover = SubResource("StyleBoxTexture_u6cbu")
+
+[node name="SLArrow" type="Button" parent="." unique_id=151887923]
+texture_filter = 3
+layout_mode = 0
+offset_left = 55.0
+offset_top = 341.0
+offset_right = 135.0
+offset_bottom = 493.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_2ydh4")
+theme_override_styles/hover = SubResource("StyleBoxTexture_wvsj5")
+
+[connection signal="pressed" from="Panel/Save" to="." method="_on_save_pressed"]

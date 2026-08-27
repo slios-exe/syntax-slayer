@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dt5ovvi1minqh"]
+
+[ext_resource type="Script" uid="uid://65juq4dl6viw" path="res://objects/exitdoor.gd" id="1_va75q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3vwvr"]
+size = Vector2(58.5, 41.5)
+
+[sub_resource type="FontVariation" id="FontVariation_j7xx1"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_va75q"]
+font = SubResource("FontVariation_j7xx1")
+font_color = Color(0.9428228, 0.94282264, 0.94282264, 1)
+outline_size = 2
+outline_color = Color(0.62152386, 0.62152386, 0.6215238, 1)
+
+[node name="exitdoor" type="Node2D" unique_id=908849518]
+
+[node name="exitdoor" type="Area2D" parent="." unique_id=445110145]
+script = ExtResource("1_va75q")
+destination_scene = "uid://cgjrwsudgmeu0"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exitdoor" unique_id=638358925]
+position = Vector2(32.75, -21.25)
+shape = SubResource("RectangleShape2D_3vwvr")
+debug_color = Color(1.8289685e-06, 0.6466742, 0.23879766, 0.41960785)
+
+[node name="doorexit" type="Label" parent="exitdoor" unique_id=1023616891]
+offset_left = -26.0
+offset_top = -43.0
+offset_right = 102.0
+offset_bottom = -17.0
+text = "Tap to Interact"
+label_settings = SubResource("LabelSettings_va75q")
+
+[connection signal="body_entered" from="exitdoor" to="exitdoor" method="_on_body_entered"]
+[connection signal="body_exited" from="exitdoor" to="exitdoor" method="_on_body_exited"]
+[connection signal="input_event" from="exitdoor" to="exitdoor" method="_on_input_event"]
