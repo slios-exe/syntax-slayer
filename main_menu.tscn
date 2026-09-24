@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://cuqr1x78ryspi"]
+
+[ext_resource type="Script" uid="uid://vdaw17wapk2a" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://bckeupnwv038h" path="res://addons/addedImages/bgmenu.png" id="2_0k4wn"]
+[ext_resource type="FontFile" uid="uid://cfwqh7magfo0d" path="res://addons/addedFonts/BetterVCR 25.09.ttf" id="3_nlkkf"]
+[ext_resource type="AudioStream" uid="uid://xvjbnerbygtp" path="res://addons/AddonSounds/Begin Your Journey.mp3" id="4_glbon"]
+[ext_resource type="Script" uid="uid://cytfepawoaw8k" path="res://bgm.gd" id="5_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://7x2j066u8twn" path="res://addons/addedImages/SetUI.png" id="6_0k4wn"]
+[ext_resource type="Texture2D" uid="uid://cfm73es8vhmwo" path="res://addons/addedImages/QuitUI.png" id="6_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://v6531erybrkw" path="res://addons/addedImages/NgUI.png" id="6_qe12f"]
+[ext_resource type="Texture2D" uid="uid://c8sm5apt32j10" path="res://addons/addedImages/QuitUIHover.png" id="7_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://buhnxkp2pvl3o" path="res://addons/addedImages/SetUIHover.png" id="7_j5v2v"]
+[ext_resource type="Texture2D" uid="uid://b4p5ek5rn4f1g" path="res://addons/addedImages/Logo.png" id="9_0k4wn"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nlkkf"]
+texture = ExtResource("6_qe12f")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qe12f"]
+texture = ExtResource("6_qe12f")
+expand_margin_left = 25.0
+expand_margin_top = 30.0
+expand_margin_right = 25.0
+expand_margin_bottom = 30.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8qtwp"]
+texture = ExtResource("6_qe12f")
+expand_margin_left = 30.0
+expand_margin_top = 35.0
+expand_margin_right = 30.0
+expand_margin_bottom = 35.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fu7sn"]
+texture = ExtResource("2_0k4wn")
+modulate_color = Color(0.56897306, 0.56897265, 0.5689729, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w44g7"]
+texture = ExtResource("6_0k4wn")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cm266"]
+texture = ExtResource("6_0k4wn")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g8g3n"]
+texture = ExtResource("6_0k4wn")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8u0te"]
+texture = ExtResource("7_j5v2v")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0k4wn"]
+texture = ExtResource("6_dy7ct")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dy7ct"]
+texture = ExtResource("6_dy7ct")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j5v2v"]
+texture = ExtResource("6_dy7ct")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iotk1"]
+texture = ExtResource("7_dy7ct")
+
+[sub_resource type="Theme" id="Theme_8qtwp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oiatc"]
+texture = ExtResource("9_0k4wn")
+
+[node name="Main Menu" type="Control" unique_id=1222387610]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_fu7sn")
+
+[node name="New Game" type="Button" parent="." unique_id=1234361657]
+top_level = true
+z_as_relative = false
+texture_filter = 3
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -163.0
+offset_top = 78.0
+offset_right = 166.0
+offset_bottom = 183.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.35853916, 0.2717847, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("3_nlkkf")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_nlkkf")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_qe12f")
+theme_override_styles/hover = SubResource("StyleBoxTexture_8qtwp")
+action_mode = 0
+text = "PLAY"
+
+[node name="Panel" type="Panel" parent="." unique_id=374234447]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_fu7sn")
+
+[node name="Settings" type="Button" parent="." unique_id=159336896]
+layout_mode = 0
+offset_left = 1071.0
+offset_top = 564.0
+offset_right = 1132.0
+offset_bottom = 625.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_w44g7")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_cm266")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_g8g3n")
+theme_override_styles/hover = SubResource("StyleBoxTexture_8u0te")
+
+[node name="Quit" type="Button" parent="." unique_id=1681629224]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 564.0
+offset_right = 80.0
+offset_bottom = 625.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_0k4wn")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_dy7ct")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_j5v2v")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iotk1")
+
+[node name="Slayer" type="Label" parent="." unique_id=1262107132]
+texture_filter = 3
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.26900002
+anchor_top = 0.108
+anchor_right = 0.73300004
+anchor_bottom = 0.46600002
+offset_left = 5.111969
+offset_top = 0.01599884
+offset_right = 4.5839844
+offset_bottom = 0.031982422
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_8qtwp")
+theme_type_variation = &"HeaderLarge"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_nlkkf")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxTexture_oiatc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bgm" type="AudioStreamPlayer2D" parent="." unique_id=1148977187]
+stream = ExtResource("4_glbon")
+script = ExtResource("5_nlkkf")
+
+[connection signal="pressed" from="New Game" to="." method="_on_new_game_pressed"]
+[connection signal="pressed" from="Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]

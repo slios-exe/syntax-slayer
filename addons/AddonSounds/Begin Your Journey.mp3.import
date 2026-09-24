@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://xvjbnerbygtp"
+path="res://.godot/imported/Begin Your Journey.mp3-1500a47ffb62d068fb82489bcc0d2c52.mp3str"
+
+[deps]
+
+source_file="res://addons/AddonSounds/Begin Your Journey.mp3"
+dest_files=["res://.godot/imported/Begin Your Journey.mp3-1500a47ffb62d068fb82489bcc0d2c52.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
